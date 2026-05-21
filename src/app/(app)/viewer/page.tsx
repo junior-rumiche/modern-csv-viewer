@@ -15,7 +15,7 @@ export default function ViewerPage() {
                             <ArrowLeft className="h-4 w-4" />
                         </Button>
                     </Link>
-                    <h1 className="text-xl font-bold tracking-tight">Modern DataView</h1>
+                    <h1 className="text-xl font-bold tracking-tight">Modern CSV Viewer</h1>
                 </div>
                 <div className="flex items-center gap-2">
                     <ModeToggle />

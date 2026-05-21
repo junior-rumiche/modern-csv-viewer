@@ -45,7 +45,7 @@ export default function LandingPage() {
             <div className="bg-primary/10 p-2 rounded-lg group-hover:bg-primary/20 transition-colors">
               <FileSpreadsheet className="h-6 w-6 text-primary" />
             </div>
-            <span className="ml-3 text-lg font-bold tracking-tight">Modern DataView</span>
+            <span className="ml-3 text-lg font-bold tracking-tight">Modern CSV Viewer</span>
           </Link>
           <nav className="flex items-center gap-6 sm:gap-8">
             <Link className="hidden md:block text-sm font-medium hover:text-primary transition-colors" href="#features">Features</Link>
@@ -187,7 +187,7 @@ export default function LandingPage() {
           <div className="container mx-auto px-4 md:px-6">
             <div className="grid lg:grid-cols-2 gap-16 items-center max-w-6xl mx-auto">
               <div>
-                <h2 className="text-3xl font-bold tracking-tight md:text-5xl mb-6">Who uses Modern DataView?</h2>
+                <h2 className="text-3xl font-bold tracking-tight md:text-5xl mb-6">Who uses Modern CSV Viewer?</h2>
                 <p className="text-lg text-muted-foreground mb-8">
                   From data scientists to marketing managers, professionals trust us to handle their sensitive data without the cloud overhead.
                 </p>
@@ -251,7 +251,7 @@ export default function LandingPage() {
                 <AccordionItem question="Is my data really private?" answer="Yes. We use 100% client-side processing. Your file is read by your browser using JavaScript and never uploaded to any server. You can even use the app offline." />
                 <AccordionItem question="What is the file size limit?" answer="We recommend files up to 10MB for optimal performance. Larger files may work depending on your computer's RAM, but might be slower." />
                 <AccordionItem question="Can I convert Excel to CSV?" answer="Absolutely. Just drop your .xlsx file and click 'Export CSV' in the toolbar." />
-                <AccordionItem question="Is it free?" answer="Yes, Modern DataView is completely free to use for personal and commercial purposes." />
+                <AccordionItem question="Is it free?" answer="Yes, Modern CSV Viewer is completely free to use for personal and commercial purposes." />
               </div>
             </div>
           </div>
@@ -279,7 +279,7 @@ export default function LandingPage() {
       {/* Footer */}
       <footer className="py-10 border-t bg-background">
         <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left text-sm text-muted-foreground">
-          <p>© 2026 Modern DataView. developed by <a href="https://github.com/junior-rumiche" target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-primary transition-colors">Junior Rumiche</a>.</p>
+          <p>© 2026 Modern CSV Viewer. Developed by <a href="https://github.com/junior-rumiche" target="_blank" rel="noopener noreferrer" className="font-semibold hover:text-primary transition-colors">Junior Rumiche</a>.</p>
           <div className="flex gap-8">
             <Link href="#" className="hover:text-foreground transition-colors">Privacy</Link>
             <Link href="#" className="hover:text-foreground transition-colors">Terms</Link>

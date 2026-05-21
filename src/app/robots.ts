@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
             allow: '/',
             disallow: '/private/',
         },
-        sitemap: 'https://modern-dataview.vercel.app/sitemap.xml',
+        sitemap: 'https://modern-csv-viewer.vercel.app/sitemap.xml',
     }
 }
